@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# Never commit game data or local replay backups
+packs.rpf
+*.rpf
+.LuciaBikiniBare/
+patch*/
+original/
+patched/
