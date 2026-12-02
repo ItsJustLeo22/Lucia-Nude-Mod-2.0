@@ -1,7 +1,5 @@
 # Lucia Nude Mod 2.0
 
-An unofficial mod for **Grand Theft Auto VI (Xbox) build 1.0.2.1 CYBERLEEK**.
-
 > **Content warning:** this mod contains full nudity of an adult fictional
 > character. Nothing else in the game is altered.
 
@@ -43,7 +41,7 @@ installer asks for yours.
 
 ## Usage
 
-Close the game first.
+Backup your pacts folder
 
 ```
 Install.bat      # apply the mod
@@ -113,12 +111,7 @@ recognise rather than overwrite unknown data.
 - Install from a pristine archive: 37/37 regions applied, result byte-identical
   to the tested build.
 - Uninstall: 37/37 restored, archive byte-identical to the original file.
-
-## Disclaimer
-
-Unofficial and not affiliated with or endorsed by Rockstar Games or Take-Two
-Interactive. No game assets are included or redistributed. You must own a
-legitimate copy of the game. Use at your own risk.
+k.
 
 ## License
 
